@@ -45,4 +45,4 @@ A inteligência do sistema segue os critérios abaixo:
 
 ## 🔗 Projeto relacionado
 
-Na fase 4, os dados dos sensores alimentam um modelo de Machine Learning e um dashboard: [FarmTech Solutions](https://github.com/ViniciusAdati/FarmTech_Solutions).
+Na fase 4, os dados dos sensores alimentam um modelo de Machine Learning e um dashboard: [FarmTech Solutions](https://github.com/ViniciusAdati/farmtech-irrigation-ml-dashboard).
