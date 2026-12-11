@@ -2,6 +2,8 @@
 
 Este repositório contém o projeto de automação agrícola desenvolvido para a Startup **FarmTech Solutions**. O objetivo é otimizar o uso de recursos hídricos através do monitoramento em tempo real de sensores e atuadores acoplados a um ESP32.
 
+![Circuito no Wokwi](docs/circuito.png)
+
 ## 📋 Descrição do Projeto
 
 O sistema monitora a umidade do solo, o pH da terra e a presença de nutrientes essenciais (NPK). Com base nesses dados, o dispositivo decide automaticamente se deve ativar a bomba de irrigação (Relé), garantindo a saúde da cultura escolhida (**Soja**) e a economia de água.
@@ -29,19 +31,18 @@ A inteligência do sistema segue os critérios abaixo:
 
 ## 📁 Arquivos do Repositório
 
-- `projeto_esp32.ino`: Código-fonte em C++/C para o ESP32.
+- `sketch.ino`: Código-fonte em C++ para o ESP32 (DHT22 no pino 4, LDR no 34, relé no 5, botões N/P/K nos pinos 25, 26 e 27).
 - `diagram.json`: Arquivo de configuração das conexões do Wokwi.
-- `circuito.png`: Imagem do esquema de montagem dos componentes.
-
-## 🎥 Demonstração
-
-Confira o funcionamento completo do projeto no vídeo abaixo:
-[Link do seu vídeo no YouTube aqui - Lembre-se de colocar como Não Listado]
+- `docs/circuito.png`: Imagem do esquema de montagem dos componentes.
 
 ## 🚀 Como Rodar o Projeto
 
 1. Acesse o [Wokwi.com](https://wokwi.com).
 2. Crie um novo projeto ESP32.
-3. Copie o conteúdo de `projeto_esp32.ino` para a aba de código.
+3. Copie o conteúdo de `sketch.ino` para a aba de código.
 4. Substitua o conteúdo da aba `diagram.json` pelo código JSON deste repositório.
 5. Inicie a simulação.
+
+## 🔗 Projeto relacionado
+
+Na fase 4, os dados dos sensores alimentam um modelo de Machine Learning e um dashboard: [FarmTech Solutions](https://github.com/ViniciusAdati/FarmTech_Solutions).
